@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "4c0e3d62-6fcc-48d6-8284-e73e66af82fb",
+		"name": "orchestrator-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "60339796",
+		"_collection_link": "https://nacidoel4del7-6730633.postman.co/workspace/Javier-Pastor-G%C3%B3mez's-Workspace~d4f5a476-92dc-4865-8785-588d926d9609/collection/60339796-4c0e3d62-6fcc-48d6-8284-e73e66af82fb?action=share&source=collection_link&creator=60339796"
+	},
+	"item": [
+		{
+			"name": "Health",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/health",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"health"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Executions",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/executions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"executions"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
